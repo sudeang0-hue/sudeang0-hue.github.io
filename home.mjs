@@ -85,7 +85,7 @@ export function renderHome() {
       <div class="home-project-shortcuts"><span>게임 프로젝트 바로가기</span><a href="gamelab.html">용사때문에 레벨업 <span aria-hidden="true">↗</span></a><a href="tasktown.html">TaskTown <span aria-hidden="true">↗</span></a></div>
     </section>
     <section class="home-practice wrap" aria-labelledby="related-practice-title">
-      <div><p class="home-eyebrow">HOW I WORK</p><h2 id="related-practice-title">보여주는 방식과<br>동작하는 흐름을 함께.</h2><a class="text-link" href="history.html">활동·경력 연혁 보기 <span aria-hidden="true">↗</span></a></div>
+      <div><p class="home-eyebrow">HOW I WORK</p><h2 id="related-practice-title">화면을 만들 때<br> 확인하는 세 가지</h2><a class="text-link" href="history.html">활동·경력 연혁 보기 <span aria-hidden="true">↗</span></a></div>
       <ol><li><span>01</span><div><h3>읽는 순서를 설계합니다.</h3><p>정보의 우선순위와 화면 이동을 정리하고, 피드백을 반영해 UI를 다듬습니다.</p></div></li><li><span>02</span><div><h3>기능의 연결을 확인합니다.</h3><p>화면과 게임 데이터를 연결하고, 입력·표시·복귀 동작을 실제 화면에서 살핍니다.</p></div></li><li><span>03</span><div><h3>작업의 기준을 공유합니다.</h3><p>본인과 팀의 작업 범위를 구분하고, 수정할 부분과 확인할 항목을 기록합니다.</p></div></li></ol>
     </section>
   </div>`;
